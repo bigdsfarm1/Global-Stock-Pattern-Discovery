@@ -1,87 +1,67 @@
 {
-  "generated_utc": "2026-11-27T14:29:57.487779+00:00",
+  "generated_utc": "2026-11-30T14:40:48.671918+00:00",
   "scope": "Rolling free-data scan: US-listed stock directories plus starter UK shares, crypto and commodity futures; NOT every exchange worldwide",
-  "requested": 7124,
-  "analysed": 106,
+  "requested": 7120,
+  "analysed": 110,
   "batch_requested": 120,
-  "batch_failed": 14,
+  "batch_failed": 10,
   "failed": [
     {
       "market": "Stocks",
-      "symbol": "BHAVR",
+      "symbol": "BPACR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BIAFW",
+      "symbol": "BREZR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BIDWR",
+      "symbol": "BRKHW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BIII-U",
-      "error": "No history"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BIII-W",
-      "error": "No history"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BIOTW",
+      "symbol": "BRLSW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BIVIW",
+      "symbol": "BRRK",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BLRKW",
+      "symbol": "BRRKU",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BLUWW",
+      "symbol": "BRRKW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BLZRW",
+      "symbol": "BRTM",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BMMX",
+      "symbol": "BRTMW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BNAIW",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BNCWW",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BNCWZ",
+      "symbol": "BSAAR",
       "error": "Insufficient candles"
     }
   ],
-  "stored_assets": 874,
-  "next_offset": 960,
+  "stored_assets": 984,
+  "next_offset": 1080,
   "directory_sources": {
-    "nasdaqlisted": 4301,
-    "otherlisted": 2763
+    "nasdaqlisted": 4299,
+    "otherlisted": 2761
   },
   "method": "Descriptive heuristics plus exploratory historical whole-chart analog matching; no validated predictive edge"
 }
