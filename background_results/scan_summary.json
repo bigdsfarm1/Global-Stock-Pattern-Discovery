@@ -1,67 +1,57 @@
 {
-  "generated_utc": "2026-11-30T14:40:48.671918+00:00",
+  "generated_utc": "2026-12-04T14:38:43.149472+00:00",
   "scope": "Rolling free-data scan: US-listed stock directories plus starter UK shares, crypto and commodity futures; NOT every exchange worldwide",
-  "requested": 7120,
-  "analysed": 110,
+  "requested": 7103,
+  "analysed": 112,
   "batch_requested": 120,
-  "batch_failed": 10,
+  "batch_failed": 8,
   "failed": [
     {
       "market": "Stocks",
-      "symbol": "BPACR",
+      "symbol": "BWIV-U",
+      "error": "No history"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "BWIV-W",
+      "error": "No history"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "BZAIW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BREZR",
+      "symbol": "CAIIW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BRKHW",
+      "symbol": "CAPNR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BRLSW",
+      "symbol": "CAQUW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BRRK",
+      "symbol": "CATL",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "BRRKU",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BRRKW",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BRTM",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BRTMW",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "BSAAR",
+      "symbol": "CATLR",
       "error": "Insufficient candles"
     }
   ],
-  "stored_assets": 984,
-  "next_offset": 1080,
+  "stored_assets": 1096,
+  "next_offset": 1200,
   "directory_sources": {
-    "nasdaqlisted": 4299,
-    "otherlisted": 2761
+    "nasdaqlisted": 4293,
+    "otherlisted": 2750
   },
   "method": "Descriptive heuristics plus exploratory historical whole-chart analog matching; no validated predictive edge"
 }
