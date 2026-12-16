@@ -1,72 +1,52 @@
 {
-  "generated_utc": "2026-12-16T07:43:51.164481+00:00",
+  "generated_utc": "2026-12-16T14:12:22.772548+00:00",
   "scope": "Rolling free-data scan: US-listed stock directories plus starter UK shares, crypto and commodity futures; NOT every exchange worldwide",
-  "requested": 7085,
-  "analysed": 109,
+  "requested": 7087,
+  "analysed": 113,
   "batch_requested": 120,
-  "batch_failed": 11,
+  "batch_failed": 7,
   "failed": [
     {
       "market": "Stocks",
-      "symbol": "CNCKW",
+      "symbol": "CRAQR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "COCHW",
+      "symbol": "CRGOW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "COOTW",
+      "symbol": "CRMLW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "COPL-U",
-      "error": "No history"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "COPL-W",
-      "error": "No history"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "COPR-W",
-      "error": "No history"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "CORZW",
+      "symbol": "CSHRW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CORZZ",
+      "symbol": "CTAAR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CRACR",
+      "symbol": "CTY",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CRACW",
-      "error": "Insufficient candles"
-    },
-    {
-      "market": "Stocks",
-      "symbol": "CRANR",
+      "symbol": "CUBWW",
       "error": "Insufficient candles"
     }
   ],
-  "stored_assets": 1432,
-  "next_offset": 1560,
+  "stored_assets": 1500,
+  "next_offset": 1680,
   "directory_sources": {
-    "nasdaqlisted": 4282,
-    "otherlisted": 2743
+    "nasdaqlisted": 4283,
+    "otherlisted": 2744
   },
   "method": "Descriptive heuristics plus exploratory historical whole-chart analog matching; no validated predictive edge"
 }
