@@ -1,52 +1,87 @@
 {
-  "generated_utc": "2026-12-16T14:12:22.772548+00:00",
+  "generated_utc": "2026-12-17T07:44:41.145845+00:00",
   "scope": "Rolling free-data scan: US-listed stock directories plus starter UK shares, crypto and commodity futures; NOT every exchange worldwide",
-  "requested": 7087,
-  "analysed": 113,
+  "requested": 7084,
+  "analysed": 106,
   "batch_requested": 120,
-  "batch_failed": 7,
+  "batch_failed": 14,
   "failed": [
     {
       "market": "Stocks",
-      "symbol": "CRAQR",
+      "symbol": "CXAIW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CRGOW",
+      "symbol": "CXIIW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CRMLW",
+      "symbol": "CYCUW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CSHRW",
+      "symbol": "CZZL",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CTAAR",
+      "symbol": "DAAQW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CTY",
+      "symbol": "DAICW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "CUBWW",
+      "symbol": "DAVEW",
       "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DAVI",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DBCAW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DFLIW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DFNSW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DFSCW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DGAC-R",
+      "error": "No history"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "DGAC-U",
+      "error": "No history"
     }
   ],
   "stored_assets": 1500,
-  "next_offset": 1680,
+  "next_offset": 1800,
   "directory_sources": {
-    "nasdaqlisted": 4283,
-    "otherlisted": 2744
+    "nasdaqlisted": 4282,
+    "otherlisted": 2742
   },
   "method": "Descriptive heuristics plus exploratory historical whole-chart analog matching; no validated predictive edge"
 }
