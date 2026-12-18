@@ -1,41 +1,56 @@
 {
-  "generated_utc": "2026-12-18T07:47:51.866055+00:00",
+  "generated_utc": "2026-12-18T14:07:27.272264+00:00",
   "scope": "Rolling free-data scan: US-listed stock directories plus starter UK shares, crypto and commodity futures; NOT every exchange worldwide",
-  "requested": 7079,
-  "analysed": 115,
+  "requested": 7080,
+  "analysed": 112,
   "batch_requested": 120,
-  "batch_failed": 5,
+  "batch_failed": 8,
   "failed": [
     {
       "market": "Stocks",
-      "symbol": "DTSQR",
+      "symbol": "ELRYW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "DYORW",
+      "symbol": "EMISR",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "ECXWW",
+      "symbol": "ENGNW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "EDBLW",
+      "symbol": "ENRDW",
       "error": "Insufficient candles"
     },
     {
       "market": "Stocks",
-      "symbol": "EGHAR",
+      "symbol": "ENVXW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "EONR-W",
+      "error": "No history"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "ERNAW",
+      "error": "Insufficient candles"
+    },
+    {
+      "market": "Stocks",
+      "symbol": "ESLAW",
       "error": "Insufficient candles"
     }
   ],
   "stored_assets": 1500,
-  "next_offset": 2040,
+  "next_offset": 2160,
   "directory_sources": {
-    "nasdaqlisted": 4279,
+    "nasdaqlisted": 4280,
     "otherlisted": 2740
   },
   "method": "Descriptive heuristics plus exploratory historical whole-chart analog matching; no validated predictive edge"
